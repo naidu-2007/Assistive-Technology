@@ -17,4 +17,4 @@ Download the jupyter notebook and open a new project and copy the code which is 
 
 Refer the hardware implentation reference and if u want to hange the implementation flow just understand the usage of each files and convert hose in u r way 
 
-# if u have any suggestions to give to me u can 
+if u have any suggestions to give to me u can 
